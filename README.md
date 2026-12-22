@@ -101,7 +101,7 @@ library. To install HoloOcean as well, use the guided set-up scripts
 To use the library from another project:
 
 ```bash
-pip install "holoocean-desert @ git+https://github.com/AndreaBedei1/HoloWithDesertCommunications.git@v1.1.0"
+pip install "holoocean-desert @ git+https://github.com/AndreaBedei1/HoloWithDesertCommunications.git@v1.2.0"
 ```
 
 Details, ports and fixes for common problems: [installation](docs/installation.md)
@@ -150,7 +150,8 @@ More complete programs are in [`examples/`](examples), and the
 ## Web laboratory
 
 The laboratory lets you choose a scenario, watch vehicles and messages on a
-map, follow the life of each message hop by hop, and compare runs. Its Network
+map live or replay them afterwards at the speed you choose, follow the life of
+each message hop by hop, and compare runs. Its Network
 Designer configures the network from menus, with an explanation for every
 parameter. See the [dashboard guide](docs/dashboard.md).
 
