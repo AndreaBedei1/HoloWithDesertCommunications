@@ -1,5 +1,6 @@
 # HoloOcean–DESERT
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25526109.svg)](https://doi.org/10.5281/zenodo.25526109)
 [![Tests](https://github.com/AndreaBedei1/HoloWithDesertCommunications/actions/workflows/tests.yml/badge.svg?branch=master)](https://github.com/AndreaBedei1/HoloWithDesertCommunications/actions/workflows/tests.yml)
 ![Python](https://img.shields.io/badge/python-3.10%E2%80%933.12-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
@@ -202,7 +203,8 @@ electromagnetic links are experimental. The full list is in
 
 If you use this software, please cite it using the metadata in
 [`CITATION.cff`](CITATION.cff) (GitHub shows them under "Cite this
-repository"), together with HoloOcean (Potokar et al., ICRA 2022) and DESERT
+repository"); release 1.2.0 is archived at Zenodo,
+[doi:10.5281/zenodo.25526110](https://doi.org/10.5281/zenodo.25526110), together with HoloOcean (Potokar et al., ICRA 2022) and DESERT
 Underwater (Campagnaro et al., UComms 2016).
 
 ## Licence

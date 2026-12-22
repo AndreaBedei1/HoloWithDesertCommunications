@@ -21,6 +21,14 @@ authors:
     orcid: "https://orcid.org/0009-0006-0359-2269"
 version: 1.2.0
 date-released: "2026-12-22"
+doi: "10.5281/zenodo.25526110"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25526110"
+    description: "Archived release v1.2.0"
+  - type: doi
+    value: "10.5281/zenodo.25526109"
+    description: "All versions (concept DOI)"
 license: MIT
 repository-code: "https://github.com/AndreaBedei1/HoloWithDesertCommunications"
 keywords:
