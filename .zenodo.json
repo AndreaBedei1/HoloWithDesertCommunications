@@ -1,0 +1,23 @@
+{
+  "title": "HoloOcean-DESERT: co-simulation of HoloOcean vehicles and DESERT Underwater networks",
+  "description": "Python library and web laboratory that couple HoloOcean 2.3 vehicle physics with the DESERT Underwater 4.0 / NS-MIRACLE network simulator running in a container. HoloOcean supplies the vehicle poses; DESERT executes the whole network stack (physical layer, propagation, interference, MAC, routing, native traffic generators and ranging) on a shared logical clock, and every run records its configuration, engine identity and network events.",
+  "creators": [
+    {
+      "name": "Bedei, Andrea",
+      "affiliation": "University of Bologna",
+      "orcid": "0009-0006-0359-2269"
+    }
+  ],
+  "license": "mit",
+  "access_right": "open",
+  "upload_type": "software",
+  "keywords": [
+    "underwater acoustic networks",
+    "underwater communication",
+    "co-simulation",
+    "autonomous underwater vehicles",
+    "HoloOcean",
+    "DESERT Underwater",
+    "NS-MIRACLE"
+  ]
+}

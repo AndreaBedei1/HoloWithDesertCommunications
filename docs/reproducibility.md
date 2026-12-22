@@ -80,12 +80,3 @@ The export ZIP (`holo-desert run … --persist DIR`, `ManagedSimulation.export`,
 Ordinary dashboard runs live in a temporary directory: export them before
 resetting. The provenance fields are described in
 [telemetry-and-reproducibility.md](telemetry-and-reproducibility.md#provenance).
-
-## Shared machines
-
-The suites can share a workstation with other simulators. On the reference
-machine they ran below normal priority on a few cores, one HoloOcean instance
-at a time, with engine containers limited to one CPU
-(`docker run --cpus=1 --memory=2g …` against `DESERT_PORT`), and HoloOcean's
-GPU load was checked before each end-to-end run. Results do not depend on wall
-time: the logical clock advances by whole physics ticks.

@@ -237,5 +237,4 @@ and survive updates.
 
 The Linux host setup and the unit tests (without rendering) were also executed
 in a clean Ubuntu 24.04 container through `scripts/check_linux_package.sh`; this
-does not certify native HoloOcean GPU rendering on Linux. The dated records are
-in [evidence/](evidence/README.md).
+does not certify native HoloOcean GPU rendering on Linux.

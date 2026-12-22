@@ -85,6 +85,3 @@ stack.
 The coordination example is not a safety system: it is a didactic example of
 reacting to message freshness. The outage happens in DESERT's power model,
 never by dropping messages in the application.
-
-The dated records in [evidence/](evidence/README.md) separate configurations
-that were implemented from demonstrations that were executed and verified.

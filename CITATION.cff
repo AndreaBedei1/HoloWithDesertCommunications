@@ -17,8 +17,10 @@ abstract: >-
 authors:
   - family-names: Bedei
     given-names: Andrea
+    affiliation: "University of Bologna"
+    orcid: "https://orcid.org/0009-0006-0359-2269"
 version: 1.1.0
-date-released: "2026-10-28"
+date-released: "2026-12-22"
 license: MIT
 repository-code: "https://github.com/AndreaBedei1/HoloWithDesertCommunications"
 keywords:

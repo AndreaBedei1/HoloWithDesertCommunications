@@ -201,11 +201,8 @@ rendering test); do not run it while other simulations use the engine.
 
 ### Recorded results
 
-The values below are model observations with substream 1 recorded in the dated
-validation reports ([evidence/validation.md](evidence/validation.md),
-[evidence/consolidation-validation.md](evidence/consolidation-validation.md),
-[evidence/desert-laboratory.md](evidence/desert-laboratory.md)); they are not
-measurements of a real modem. Validation runs used `--fast`.
+The values below are model observations with substream 1 recorded in the
+validation runs of the release; they are not measurements of a real modem. Validation runs used `--fast`.
 
 | Example | Logical duration | Generated | Delivered | TTL expired | Observation |
 |---|---:|---:|---:|---:|---|
@@ -222,8 +219,7 @@ YAML, upstream BPSK) reproduced the same generated/delivered/expired counts for
 E01–E06 with zero pending messages.
 
 E03: by generation-time cohort, 5/6 delivered in the first 12 s, 0/15 between
-25 and 55 s, 10/10 between 70 and 100 s (105 dB SPL). The diagnosis
-([evidence/e03-loss-diagnosis.md](evidence/e03-loss-diagnosis.md)) attributes
+25 and 55 s, 10/10 between 70 and 100 s (105 dB SPL). The event log attributes
 the 22 failures of messages generated at 13, 15, …, 55 s to 21 `noise_error`
 and 1 second-test `interference_error`, all after actual transmission; the
 dominant cause is the BER at 105 dB with the −10 dB receiver penalty on frames

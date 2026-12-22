@@ -2,6 +2,10 @@
 
 ## 1.1.0 — 2026-10-28
 
+Archived on Zenodo on 2026-12-22 with author and citation metadata and a
+user-oriented README; internal development records were removed from the
+documentation. The code is unchanged.
+
 Dashboard and scenario discovery release. Engines, protocols, the E01–E06
 configurations and their recorded results are unchanged.
 

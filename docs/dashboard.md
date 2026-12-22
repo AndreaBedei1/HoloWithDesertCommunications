@@ -384,9 +384,6 @@ with an explicit `text/javascript` content type (see
 Browser tests (Playwright, `tests/frontend`) cover the dashboard, the Network
 Designer and the scenario editor; presentation fixtures intercept requests only
 in the browser and are marked by a visible banner, so they do not prove physics
-or networking. The dated visual review and real-backend checks are recorded in
-[evidence/ui-review.md](evidence/ui-review.md) and
-[evidence/desert-laboratory.md](evidence/desert-laboratory.md); screenshots are
-in [images/](images/): release 1.1.0 captured on 2026-10-28 from real DESERT
+or networking. Screenshots are in [images/](images/): release 1.1.0 captured on 2026-10-28 from real DESERT
 runs on an isolated engine (E01–E09 started from the dashboard, E05 shown;
 `dashboard-messages-390.png` is the 390 px layout).

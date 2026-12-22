@@ -324,10 +324,10 @@ risk after a passed noise test is `q = (Pt − Pn) / (1 − Pn)`, so that
 by their fractional bit duration. With zero interference `q = 0` and no second
 draw is made. Because the number of RNG draws changes, compare statistics, not
 individual outcomes. It is a patch of the idealised BPSK model, not a
-calibration against a modem or sea measurements. The controlled test that
-motivated it is recorded in [evidence/desert-laboratory.md](evidence/desert-laboratory.md)
-(two fixed nodes at 40 m, 105 dB SPL, 24 frames per variant: upstream 3/24
-decoded, corrected 11/24; empirical frequencies, not PER estimates).
+calibration against a modem or sea measurements. In a controlled test with two
+fixed nodes at 40 m, 105 dB SPL and 24 frames per variant, 3/24 frames were
+decoded with the upstream model and 11/24 with the corrected one (empirical
+frequencies, not PER estimates).
 
 ## Per-node overrides
 

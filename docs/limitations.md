@@ -129,6 +129,3 @@ summary of verified capabilities is in [capabilities.md](capabilities.md).
   responsibility.
 - Only `HoveringAUV` and the `OpenWater` world are offered and verified in the
   editor.
-
-Dated measurements and the commands actually executed are in
-[evidence/](evidence/README.md).
